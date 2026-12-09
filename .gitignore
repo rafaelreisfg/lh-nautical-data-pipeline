@@ -1,0 +1,19 @@
+# Ambientes virtuais e cache do Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Credenciais e variáveis de ambiente locais
+.env
+
+# Dados brutos (mantém a pasta data/ no Git, mas ignora os CSVs)
+data/*.csv
+!data/.gitkeep
+
+# Arquivos de sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
